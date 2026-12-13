@@ -1,8 +1,8 @@
 {
   "source": "anyang-public-restroom-seed",
   "region": "경기도 안양시",
-  "generatedAt": "2026-12-12T10:43:31.498091+00:00",
-  "syncStatus": "source-unavailable",
+  "generatedAt": "2026-12-13T08:52:23.532328+00:00",
+  "syncStatus": "geocode-pending",
   "officialRecordCount": 249,
   "usableCoordinateCount": 0,
   "items": [
@@ -19,8 +19,8 @@
       "sourceRegion": "안양시",
       "openCategory": "정시",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -34,7 +34,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000101976",
@@ -79,8 +79,8 @@
       "sourceRegion": "안양시",
       "openCategory": "",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -94,7 +94,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000101887",
@@ -170,7 +170,7 @@
       "openCategory": "정시",
       "openHours": "07:00~20:00",
       "isOpen": true,
-      "openStatus": "closing-soon",
+      "openStatus": "open",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -184,7 +184,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": true
+      "closingSoon": false
     },
     {
       "id": "anyang-202238300000101866",
@@ -259,8 +259,8 @@
       "sourceRegion": "안양시",
       "openCategory": "정시",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -274,7 +274,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000101857",
@@ -289,8 +289,8 @@
       "sourceRegion": "안양시",
       "openCategory": "정시",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -304,7 +304,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000101880",
@@ -319,8 +319,8 @@
       "sourceRegion": "안양시",
       "openCategory": "정시",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -334,7 +334,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000101961",
@@ -499,8 +499,8 @@
       "sourceRegion": "안양시",
       "openCategory": "정시",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -514,7 +514,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000101903",
@@ -559,8 +559,8 @@
       "sourceRegion": "안양시",
       "openCategory": "정시",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -574,7 +574,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000101928",
@@ -589,8 +589,8 @@
       "sourceRegion": "안양시",
       "openCategory": "",
       "openHours": "09:00-18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -604,7 +604,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202438300000100017",
@@ -919,8 +919,8 @@
       "sourceRegion": "안양시",
       "openCategory": "",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -934,7 +934,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000102059",
@@ -949,8 +949,8 @@
       "sourceRegion": "안양시",
       "openCategory": "",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -964,7 +964,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000102044",
@@ -979,8 +979,8 @@
       "sourceRegion": "안양시",
       "openCategory": "정시",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -994,7 +994,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000101923",
@@ -1129,8 +1129,8 @@
       "sourceRegion": "안양시",
       "openCategory": "정시",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -1144,7 +1144,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000101763",
@@ -1339,8 +1339,8 @@
       "sourceRegion": "안양시",
       "openCategory": "",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -1354,7 +1354,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000102002",
@@ -1399,8 +1399,8 @@
       "sourceRegion": "안양시",
       "openCategory": "",
       "openHours": "05:00~19:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "open",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -1489,8 +1489,8 @@
       "sourceRegion": "안양시",
       "openCategory": "정시",
       "openHours": "09:00~ 18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -1504,7 +1504,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000101931",
@@ -1520,7 +1520,7 @@
       "openCategory": "",
       "openHours": "09:00~20:00",
       "isOpen": true,
-      "openStatus": "closing-soon",
+      "openStatus": "open",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -1534,7 +1534,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": true
+      "closingSoon": false
     },
     {
       "id": "anyang-202238300000102068",
@@ -1549,8 +1549,8 @@
       "sourceRegion": "안양시",
       "openCategory": "",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -1564,7 +1564,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000102014",
@@ -1609,8 +1609,8 @@
       "sourceRegion": "안양시",
       "openCategory": "정시",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -1624,7 +1624,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202438300000100003",
@@ -1759,8 +1759,8 @@
       "sourceRegion": "안양시",
       "openCategory": "",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -1774,7 +1774,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000101990",
@@ -1909,8 +1909,8 @@
       "sourceRegion": "안양시",
       "openCategory": "",
       "openHours": "08:30~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -1924,7 +1924,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000101810",
@@ -2029,8 +2029,8 @@
       "sourceRegion": "안양시",
       "openCategory": "",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -2044,7 +2044,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000101926",
@@ -2239,8 +2239,8 @@
       "sourceRegion": "안양시",
       "openCategory": "",
       "openHours": "10:00~19:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "open",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -2539,8 +2539,8 @@
       "sourceRegion": "안양시",
       "openCategory": "",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -2554,7 +2554,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000101825",
@@ -2869,8 +2869,8 @@
       "sourceRegion": "안양시",
       "openCategory": "",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -2884,7 +2884,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000102045",
@@ -2929,8 +2929,8 @@
       "sourceRegion": "안양시",
       "openCategory": "정시",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -2944,7 +2944,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000101848",
@@ -3019,8 +3019,8 @@
       "sourceRegion": "안양시",
       "openCategory": "정시",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -3034,7 +3034,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000101908",
@@ -3139,8 +3139,8 @@
       "sourceRegion": "안양시",
       "openCategory": "",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -3154,7 +3154,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202338300000100001",
@@ -3319,8 +3319,8 @@
       "sourceRegion": "안양시",
       "openCategory": "",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -3334,7 +3334,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000102050",
@@ -3349,8 +3349,8 @@
       "sourceRegion": "안양시",
       "openCategory": "",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -3364,7 +3364,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000101944",
@@ -3379,8 +3379,8 @@
       "sourceRegion": "안양시",
       "openCategory": "",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -3394,7 +3394,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000101958",
@@ -3409,8 +3409,8 @@
       "sourceRegion": "안양시",
       "openCategory": "",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -3424,7 +3424,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000101792",
@@ -3589,8 +3589,8 @@
       "sourceRegion": "안양시",
       "openCategory": "",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -3604,7 +3604,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000101884",
@@ -3679,8 +3679,8 @@
       "sourceRegion": "안양시",
       "openCategory": "",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -3694,7 +3694,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000101765",
@@ -3739,8 +3739,8 @@
       "sourceRegion": "안양시",
       "openCategory": "",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -3754,7 +3754,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000102087",
@@ -3859,8 +3859,8 @@
       "sourceRegion": "안양시",
       "openCategory": "정시",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -3874,7 +3874,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000101858",
@@ -3949,8 +3949,8 @@
       "sourceRegion": "안양시",
       "openCategory": "",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -3964,7 +3964,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000101849",
@@ -3979,8 +3979,8 @@
       "sourceRegion": "안양시",
       "openCategory": "",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -3994,7 +3994,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000101784",
@@ -4069,8 +4069,8 @@
       "sourceRegion": "안양시",
       "openCategory": "정시",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -4084,7 +4084,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202438300000100024",
@@ -4099,8 +4099,8 @@
       "sourceRegion": "안양시",
       "openCategory": "정시",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -4114,7 +4114,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000102056",
@@ -4369,8 +4369,8 @@
       "sourceRegion": "안양시",
       "openCategory": "정시",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -4384,7 +4384,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000101964",
@@ -4579,8 +4579,8 @@
       "sourceRegion": "안양시",
       "openCategory": "",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -4594,7 +4594,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000101922",
@@ -4669,8 +4669,8 @@
       "sourceRegion": "안양시",
       "openCategory": "",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -4684,7 +4684,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000101975",
@@ -5149,8 +5149,8 @@
       "sourceRegion": "안양시",
       "openCategory": "",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -5164,7 +5164,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000102017",
@@ -5269,8 +5269,8 @@
       "sourceRegion": "안양시",
       "openCategory": "정시",
       "openHours": "08:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -5284,7 +5284,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000101956",
@@ -5299,8 +5299,8 @@
       "sourceRegion": "안양시",
       "openCategory": "",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -5314,7 +5314,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000101764",
@@ -5359,8 +5359,8 @@
       "sourceRegion": "안양시",
       "openCategory": "",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -5374,7 +5374,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000102020",
@@ -5539,8 +5539,8 @@
       "sourceRegion": "안양시",
       "openCategory": "",
       "openHours": "10:00~19:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "open",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -5599,8 +5599,8 @@
       "sourceRegion": "안양시",
       "openCategory": "",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -5614,7 +5614,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000102039",
@@ -5659,8 +5659,8 @@
       "sourceRegion": "안양시",
       "openCategory": "",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -5674,7 +5674,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000102024",
@@ -5749,8 +5749,8 @@
       "sourceRegion": "안양시",
       "openCategory": "",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -5764,7 +5764,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000101867",
@@ -5809,8 +5809,8 @@
       "sourceRegion": "안양시",
       "openCategory": "",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -5824,7 +5824,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000101805",
@@ -5870,7 +5870,7 @@
       "openCategory": "정시",
       "openHours": "09:00~20:00",
       "isOpen": true,
-      "openStatus": "closing-soon",
+      "openStatus": "open",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -5884,7 +5884,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": true
+      "closingSoon": false
     },
     {
       "id": "anyang-202238300000101974",
@@ -5929,8 +5929,8 @@
       "sourceRegion": "안양시",
       "openCategory": "",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -5944,7 +5944,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000101772",
@@ -5960,7 +5960,7 @@
       "openCategory": "",
       "openHours": "07:00~20:00",
       "isOpen": true,
-      "openStatus": "closing-soon",
+      "openStatus": "open",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -5974,7 +5974,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": true
+      "closingSoon": false
     },
     {
       "id": "anyang-202238300000101927",
@@ -6019,8 +6019,8 @@
       "sourceRegion": "안양시",
       "openCategory": "",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -6034,7 +6034,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000102060",
@@ -6139,8 +6139,8 @@
       "sourceRegion": "안양시",
       "openCategory": "정시",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -6154,7 +6154,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000102038",
@@ -6290,7 +6290,7 @@
       "openCategory": "정시",
       "openHours": "08:00~20:00",
       "isOpen": true,
-      "openStatus": "closing-soon",
+      "openStatus": "open",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -6304,7 +6304,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": true
+      "closingSoon": false
     },
     {
       "id": "anyang-202238300000101822",
@@ -6589,8 +6589,8 @@
       "sourceRegion": "안양시",
       "openCategory": "정시",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -6604,7 +6604,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000101955",
@@ -6740,7 +6740,7 @@
       "openCategory": "",
       "openHours": "09:00~20:00",
       "isOpen": true,
-      "openStatus": "closing-soon",
+      "openStatus": "open",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -6754,7 +6754,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": true
+      "closingSoon": false
     },
     {
       "id": "anyang-202238300000101845",
@@ -6799,8 +6799,8 @@
       "sourceRegion": "안양시",
       "openCategory": "",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -6814,7 +6814,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000101823",
@@ -6889,8 +6889,8 @@
       "sourceRegion": "안양시",
       "openCategory": "정시",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -6904,7 +6904,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000102029",
@@ -7009,8 +7009,8 @@
       "sourceRegion": "안양시",
       "openCategory": "정시",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -7024,7 +7024,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000101890",
@@ -7069,8 +7069,8 @@
       "sourceRegion": "안양시",
       "openCategory": "정시",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -7084,7 +7084,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000101816",
@@ -7099,8 +7099,8 @@
       "sourceRegion": "안양시",
       "openCategory": "",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -7114,7 +7114,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000101977",
@@ -7159,8 +7159,8 @@
       "sourceRegion": "안양시",
       "openCategory": "",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -7174,7 +7174,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000101783",
@@ -7219,8 +7219,8 @@
       "sourceRegion": "안양시",
       "openCategory": "",
       "openHours": "09:00~18:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "closing-soon",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -7234,7 +7234,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": false
+      "closingSoon": true
     },
     {
       "id": "anyang-202238300000101886",
@@ -7400,7 +7400,7 @@
       "openCategory": "정시",
       "openHours": "08:00~20:00",
       "isOpen": true,
-      "openStatus": "closing-soon",
+      "openStatus": "open",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -7414,7 +7414,7 @@
       "verified": true,
       "source": "공중화장실정보.csv",
       "geocodeStatus": "pending",
-      "closingSoon": true
+      "closingSoon": false
     },
     {
       "id": "anyang-202238300000101817",
@@ -7477,9 +7477,6 @@
       "closingSoon": false
     }
   ],
-  "openStatusComputedAt": "2026-12-12T19:43:31.630310+09:00",
-  "openStatusParsedCount": 249,
-  "sourceUrl": "https://file.localdata.go.kr/file/public_restroom_info/info",
-  "lastSyncAttemptAt": "2026-12-13T08:37:23.106674+00:00",
-  "syncError": "HTTP Error 403: Forbidden"
+  "openStatusComputedAt": "2026-12-13T17:52:23.750913+09:00",
+  "openStatusParsedCount": 249
 }
