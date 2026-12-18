@@ -1,8 +1,8 @@
 {
   "source": "anyang-public-restroom-seed",
   "region": "경기도 안양시",
-  "generatedAt": "2026-12-17T23:51:39.754282+00:00",
-  "syncStatus": "source-unavailable",
+  "generatedAt": "2026-12-18T23:52:24.608872+00:00",
+  "syncStatus": "geocode-pending",
   "officialRecordCount": 249,
   "usableCoordinateCount": 0,
   "items": [
@@ -7477,9 +7477,6 @@
       "closingSoon": false
     }
   ],
-  "openStatusComputedAt": "2026-12-18T08:51:40.015934+09:00",
-  "openStatusParsedCount": 249,
-  "sourceUrl": "https://file.localdata.go.kr/file/public_restroom_info/info",
-  "lastSyncAttemptAt": "2026-12-18T23:43:45.297503+00:00",
-  "syncError": "<urlopen error timed out>"
+  "openStatusComputedAt": "2026-12-19T08:52:24.758324+09:00",
+  "openStatusParsedCount": 249
 }
