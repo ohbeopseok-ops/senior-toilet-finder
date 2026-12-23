@@ -1,13 +1,9 @@
 name: Sync Public Toilet Data
 
+# Scheduled sync moved to weekly-toilet-refresh.yml (weekly, single commit/push).
+# Kept for manual runs only (workflow_dispatch), so it never triggers a Netlify build on its own.
 on:
-  schedule:
-    - cron: "20 20 * * *"
   workflow_dispatch:
-  push:
-    paths:
-      - "scripts/sync_public_toilets.py"
-      - ".github/workflows/sync-public-toilets.yml"
 
 permissions:
   contents: write
