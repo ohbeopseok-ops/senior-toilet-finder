@@ -1,0 +1,92 @@
+name: Weekly Toilet Data Refresh
+
+# Two separate daily workflows used to push two commits every morning
+# (sync-public-toilets.yml "data: refresh official public toilet cache" and
+# geocode-toilets.yml "data: geocode Anyang toilets and refresh report"),
+# which triggered two Netlify production builds per day (30 credits/day).
+# This workflow runs both pipelines back to back once a week and pushes
+# a single commit, so Netlify builds at most once per week.
+
+on:
+  schedule:
+    # Every Monday 08:30 KST (Sunday 23:30 UTC)
+    - cron: "30 23 * * 0"
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/sync_public_toilets.py"
+      - "scripts/prepare_anyang_live.py"
+      - "scripts/geocode_toilets.py"
+      - "scripts/compute_open_status.py"
+      - "scripts/report_anyang_geocode.py"
+      - "scripts/promote_anyang_live.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-toilet-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout latest main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install coordinate converter
+        run: pip install pyproj
+
+      # 1) Official public restroom cache sync (formerly sync-public-toilets.yml)
+      - name: Sync official public restroom data
+        env:
+          PUBLIC_TOILET_SOURCE_URL: ${{ vars.PUBLIC_TOILET_SOURCE_URL }}
+        run: |
+          if [ -z "$PUBLIC_TOILET_SOURCE_URL" ]; then
+            unset PUBLIC_TOILET_SOURCE_URL
+          fi
+          python3 scripts/sync_public_toilets.py
+
+      # 2) Anyang geocode pipeline (formerly geocode-toilets.yml)
+      - name: Prepare Anyang live dataset
+        run: python3 scripts/prepare_anyang_live.py
+
+      - name: Geocode all Anyang restroom addresses
+        env:
+          JUSO_SEARCH_KEY: ${{ secrets.JUSO_SEARCH_KEY }}
+          JUSO_COORD_KEY: ${{ secrets.JUSO_COORD_KEY }}
+          GEOCODE_REGIONS: "안양시"
+          GEOCODE_MAX: "249"
+        run: python3 scripts/geocode_toilets.py
+
+      - name: Compute current opening status
+        run: python3 scripts/compute_open_status.py
+
+      - name: Build district success and failure report
+        run: python3 scripts/report_anyang_geocode.py
+
+      - name: Promote live Anyang data and retire prototype fallback when ready
+        run: python3 scripts/promote_anyang_live.py
+
+      # 3) One commit & one push for everything above.
+      #    Skipped entirely when there is nothing staged, so no Netlify build runs.
+      - name: Commit and push once
+        run: |
+          git add data/toilets-live.json data/toilets-fallback.json data/anyang-geocode-report.json docs/ANYANG_GEOCODE_REPORT.md
+          if git diff --cached --quiet; then
+            echo "No toilet data changes - skipping commit and push (no Netlify deploy)"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "data: weekly toilet refresh (official cache + Anyang geocode report)"
+          git pull --rebase origin main
+          git push
