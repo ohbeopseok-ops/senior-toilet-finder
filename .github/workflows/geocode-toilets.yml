@@ -1,13 +1,9 @@
 name: Geocode Public Toilet Addresses
 
+# Scheduled geocoding moved to weekly-toilet-refresh.yml (weekly, single commit/push).
+# Kept for manual runs only (workflow_dispatch), so it never triggers a Netlify build on its own.
 on:
-  schedule:
-    - cron: "40 20 * * *"
   workflow_dispatch:
-  push:
-    paths:
-      - "scripts/geocode_toilets.py"
-      - ".github/workflows/geocode-toilets.yml"
 
 permissions:
   contents: write
