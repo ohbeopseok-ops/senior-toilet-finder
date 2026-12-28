@@ -1,14 +1,11 @@
 name: Sync Data.go.kr Public Toilets
 
+# Scheduled sync moved to weekly-toilet-refresh.yml (weekly, single commit/push).
+# Kept for manual runs only (workflow_dispatch), so it never triggers a Netlify build on its own.
+# 2026-12-28: hourly cron ("10 * * * *") and push trigger removed to protect Netlify credits
+# (production deploy = 15 of 300 monthly credits; the hourly job could commit and deploy at any hour).
 on:
-  schedule:
-    - cron: "10 * * * *"
   workflow_dispatch:
-  push:
-    paths:
-      - "scripts/sync_data_go_kr.py"
-      - "scripts/compute_open_status.py"
-      - ".github/workflows/sync-data-go-kr.yml"
 
 permissions:
   contents: write
