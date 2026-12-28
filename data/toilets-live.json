@@ -1,7 +1,7 @@
 {
   "source": "anyang-public-restroom-seed",
   "region": "경기도 안양시",
-  "generatedAt": "2026-12-23T00:44:05.293935+00:00",
+  "generatedAt": "2026-12-28T03:04:10.642899+00:00",
   "syncStatus": "geocode-pending",
   "officialRecordCount": 249,
   "usableCoordinateCount": 0,
@@ -2239,8 +2239,8 @@
       "sourceRegion": "안양시",
       "openCategory": "",
       "openHours": "10:00~19:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "open",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -5539,8 +5539,8 @@
       "sourceRegion": "안양시",
       "openCategory": "",
       "openHours": "10:00~19:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "open",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -7189,8 +7189,8 @@
       "sourceRegion": "안양시",
       "openCategory": "정시",
       "openHours": "11:00~23:00",
-      "isOpen": false,
-      "openStatus": "closed",
+      "isOpen": true,
+      "openStatus": "open",
       "openStatusVerified": false,
       "stairs": false,
       "stairsVerified": false,
@@ -7477,6 +7477,6 @@
       "closingSoon": false
     }
   ],
-  "openStatusComputedAt": "2026-12-23T09:44:05.497706+09:00",
+  "openStatusComputedAt": "2026-12-28T12:04:10.853865+09:00",
   "openStatusParsedCount": 249
 }
