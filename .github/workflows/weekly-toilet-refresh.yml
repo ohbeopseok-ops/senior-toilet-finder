@@ -1,11 +1,15 @@
 name: Weekly Toilet Data Refresh
 
-# Two separate daily workflows used to push two commits every morning
+# One weekly data refresh that pushes a single commit (so Netlify builds at most once a week).
+#
+# 2026-12-23: two daily workflows used to push two commits every morning
 # (sync-public-toilets.yml "data: refresh official public toilet cache" and
 # geocode-toilets.yml "data: geocode Anyang toilets and refresh report"),
 # which triggered two Netlify production builds per day (30 credits/day).
-# This workflow runs both pipelines back to back once a week and pushes
-# a single commit, so Netlify builds at most once per week.
+# 2026-12-28: sync-data-go-kr.yml still ran hourly (cron "10 * * * *") and could commit
+# "data: refresh data.go.kr public restroom cache" and trigger a 15-credit production deploy
+# at any hour whenever the API data changed. It is now manual-only and its pipeline runs
+# inside this weekly workflow instead.
 
 on:
   schedule:
@@ -15,6 +19,7 @@ on:
   push:
     paths:
       - "scripts/sync_public_toilets.py"
+      - "scripts/sync_data_go_kr.py"
       - "scripts/prepare_anyang_live.py"
       - "scripts/geocode_toilets.py"
       - "scripts/compute_open_status.py"
@@ -55,7 +60,35 @@ jobs:
           fi
           python3 scripts/sync_public_toilets.py
 
-      # 2) Anyang geocode pipeline (formerly geocode-toilets.yml)
+      # 2) data.go.kr official public-restroom API sync (formerly sync-data-go-kr.yml, hourly)
+      #    Same gate as the old workflow: runs only when both the service key (secret) and
+      #    the endpoint (variable) are configured; otherwise the step is skipped cleanly.
+      #    sync_data_go_kr.py writes data/toilets-live.json and data/schema-report.json.
+      #    The Anyang live pipeline below rebuilds data/toilets-live.json from
+      #    data/anyang-toilets.json, so data/schema-report.json is the persisted artifact of
+      #    this step; its opening status is computed by the shared step further below.
+      - name: Check DATA.GO.KR API configuration
+        id: datagokr
+        env:
+          DATA_GO_KR_SERVICE_KEY: ${{ secrets.DATA_GO_KR_SERVICE_KEY }}
+          DATA_GO_KR_ENDPOINT: ${{ vars.DATA_GO_KR_ENDPOINT }}
+        run: |
+          if [ -n "$DATA_GO_KR_SERVICE_KEY" ] && [ -n "$DATA_GO_KR_ENDPOINT" ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+            echo "DATA.GO.KR API configuration ready"
+          else
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            echo "DATA.GO.KR endpoint or service key not configured; sync will be skipped"
+          fi
+
+      - name: Fetch official public-restroom API and inspect schema
+        if: steps.datagokr.outputs.ready == 'true'
+        env:
+          DATA_GO_KR_SERVICE_KEY: ${{ secrets.DATA_GO_KR_SERVICE_KEY }}
+          DATA_GO_KR_ENDPOINT: ${{ vars.DATA_GO_KR_ENDPOINT }}
+        run: python3 scripts/sync_data_go_kr.py
+
+      # 3) Anyang geocode pipeline (formerly geocode-toilets.yml)
       - name: Prepare Anyang live dataset
         run: python3 scripts/prepare_anyang_live.py
 
@@ -76,11 +109,14 @@ jobs:
       - name: Promote live Anyang data and retire prototype fallback when ready
         run: python3 scripts/promote_anyang_live.py
 
-      # 3) One commit & one push for everything above.
+      # 4) One commit & one push for everything above.
       #    Skipped entirely when there is nothing staged, so no Netlify build runs.
       - name: Commit and push once
         run: |
           git add data/toilets-live.json data/toilets-fallback.json data/anyang-geocode-report.json docs/ANYANG_GEOCODE_REPORT.md
+          if [ -f data/schema-report.json ]; then
+            git add data/schema-report.json
+          fi
           if git diff --cached --quiet; then
             echo "No toilet data changes - skipping commit and push (no Netlify deploy)"
             exit 0
